@@ -1,0 +1,177 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Girls Hostel Management System</title>
+
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Girls Hostel Management</h1>
+        <p>Manage Students and Hostel Rooms</p>
+    </header>
+
+    <main class="container">
+
+       
+        <section class="dashboard">
+
+            <div class="card">
+                <h3>Total Students</h3>
+                <p id="totalStudents">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Total Rooms</h3>
+                <p id="totalRooms">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Available Beds</h3>
+                <p id="availableBeds">0</p>
+            </div>
+
+        </section>
+
+       
+        <section class="section">
+
+            <h2>Student Registration</h2>
+
+            <form id="studentForm">
+
+                <input type="hidden" id="studentId">
+
+                <input
+                    type="text"
+                    id="studentName"
+                    placeholder="Enter Student Name"
+                    required
+                >
+
+                <input
+                    type="tel"
+                    id="studentPhone"
+                    placeholder="Enter Phone Number"
+                    pattern="[6-9][0-9]{9}"
+                    maxlength="10"
+                    required
+                >
+
+                <input
+                    type="text"
+                    id="studentCourse"
+                    placeholder="Enter Course"
+                    required
+                >
+
+                <select id="studentRoom" required>
+                    <option value="">Select Room</option>
+                </select>
+
+                <button type="submit" id="studentSubmit">
+                    Add Student
+                </button>
+
+                <button type="button" id="cancelEdit" hidden>
+                    Cancel Edit
+                </button>
+
+            </form>
+
+        </section>
+
+        
+        <section class="section">
+
+            <h2>Student Details</h2>
+
+            <div class="table-wrapper">
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Name</th>
+                            <th>Phone</th>
+                            <th>Course</th>
+                            <th>Room</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="studentTable">
+                    </tbody>
+                </table>
+
+            </div>
+
+        </section>
+
+        
+        <section class="section">
+
+            <h2>Room Management</h2>
+
+            <form id="roomForm">
+
+                <input
+                    type="text"
+                    id="roomNumber"
+                    placeholder="Enter Room Number"
+                    required
+                >
+
+                <input
+                    type="number"
+                    id="roomCapacity"
+                    placeholder="Enter Room Capacity"
+                    min="1"
+                    step="1"
+                    required
+                >
+
+                <button type="submit" id="roomSubmit">
+                    Add Room
+                </button>
+
+            </form>
+
+        </section>
+
+        
+        <section class="section">
+
+            <h2>Room Details</h2>
+
+            <div class="table-wrapper">
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Room Number</th>
+                            <th>Capacity</th>
+                            <th>Occupied Beds</th>
+                            <th>Available Beds</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="roomTable">
+                    </tbody>
+                </table>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="assets/js/app.js"></script>
+
+</body>
+</html>
